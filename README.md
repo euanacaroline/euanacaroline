@@ -37,23 +37,6 @@ Me chamo Ana Caroline, tenho 20 anos e sou natural de Pernambuco. Concluí o ens
 <br/>
 <br/>
 
-<p align="left">
-    <a href="https://github.com/euanacaroline?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/euanacaroline?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/euanacaroline?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/euanacaroline?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
 ---
 
 ### 📊 Estatísticas do GitHub
